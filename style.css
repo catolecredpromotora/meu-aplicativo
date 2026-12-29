@@ -777,4 +777,21 @@ img {
         font-size: 34px;
     }
 }
+@media (max-width: 520px) {
+    .photo-symbol {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        overflow: visible;
+    }
+
+    .photo-symbol img {
+        width: 100%;
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+        display: block;
+    }
+}
+
 
